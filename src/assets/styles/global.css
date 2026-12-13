@@ -1,0 +1,24 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-sizing: border-box;
+}
+
+:root {
+    --cor-fundo: #0F0F14;
+    --cor-texto: #F5F0E6;
+    --cor-detalhes: #D4A017;
+    --cor-texto-sobre-dourado: #0F0F14;
+    --cor-dourado-hover: #BA8C14;
+    --cor-foco: #F5F0E6;
+    --cor-superficie: #1A1D26;
+
+    --cor-regiao-norte: #153B17;
+    --cor-regiao-nordeste: #4D1F1A;
+    --cor-regiao-sudeste: #163966;
+
+    --fonte-titulo: 'Cinzel Decorative', serif;
+    --fonte-texto: 'Lato', sans-serif;
+
+}
